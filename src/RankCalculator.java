@@ -25,7 +25,7 @@ public class RankCalculator {
         else if (victory <= 50) { return "Silver"; }
         else if (victory <= 80) { return "Gold"; }
         else if (victory <= 90) { return "Diamond"; }
-        else if (victory <= 100) { return "Lendario"; }
+        else if (victory <= 100) { return "Legendary"; }
         else { return "Immortal"; }
     }
 
